@@ -1,11 +1,11 @@
 cask "dymocraft" do
   version "0.1.0"
-  sha256 "c3332de24dbfc54fc05fcdc63346d6c79c66d0243e211533cb13a6b36c1753dc"
+  sha256 "83594bee2522a0534b2f4b0fb619c7bfef52492106dcc6d88844646102cd537e"
 
   url "https://github.com/iamvaleriofantozzi/DymoCraft/releases/download/v#{version}/DymoCraft_#{version}_universal.dmg"
   name "DymoCraft"
   desc "Free your DYMO printers — 100% offline desktop label editor"
-  homepage "https://github.com/iamvaleriofantozzi/DymoCraft"
+  homepage "https://iamvaleriofantozzi.github.io/DymoCraft/"
 
   app "DymoCraft.app"
 
